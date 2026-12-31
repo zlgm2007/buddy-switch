@@ -1,0 +1,29 @@
+== buddy-switch T-78 native-restore verification ==
+repo: /Users/zhouliang/Desktop/work/buddy-switch
+node: v22.23.2 (/Users/zhouliang/Library/Application Support/doubao_cli/sandbox_envs_dir/sandbox_runtime/bases/f27a92aaf7a85bf32aea1edc5fb4222a/bin/node)
+
+✔ cc-switch inspect flags buddy-switch residue in providers and proxy_live_backup (30.044458ms)
+✔ cc-switch repair is dry-run by default, and --apply backs up the DB then cleans only buddy residue (88.548209ms)
+✔ claude-apply captures one clean baseline and repeated applies never overwrite it; native-restore returns the exact original (513.427708ms)
+✔ SIGTERM graceful exit restores native Anthropic settings (and the closed port is no longer referenced) (293.864625ms)
+✔ SIGINT graceful exit restores native Anthropic settings (269.64325ms)
+✔ SIGKILL / crash: detached guardian watchdog restores native settings automatically (349.581ms)
+✔ hard kill without guardian leaves a residual pointing at the dead port (repro), and native-restore recovers it (364.687709ms)
+✔ startup residual recovery: desired=false + settings still pointing at buddy-switch -> serve restores native on boot (361.480125ms)
+✔ start/stop/start cycle: previously enabled binding is re-applied on start and restored again on stop (355.537125ms)
+✔ legacy polluted install (no baseline, all .bak polluted): serve adopts, synthesis strips all buddy env, exit restores native (187.361ms)
+✔ legacy polluted install with one clean native .bak prefers that exact snapshot as baseline (188.067375ms)
+✔ restore never clobbers a config that cc-switch / another tool owns (266.892458ms)
+✔ Web console: apply -> /api/state buddy-switch -> POST /api/claude/restore-native restores native while gateway keeps running (307.034833ms)
+✔ gateway fails to listen (port busy): reverted to native instead of leaving a dangling binding (255.65025ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11428.525333
+
+== all native-restore scenarios passed ==
+EXIT=0

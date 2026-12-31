@@ -1,0 +1,23 @@
+{
+  "name": "buddy-switch",
+  "version": "0.2.0",
+  "description": "Local AI model gateway and switcher for sharing WorkBuddy custom models with Claude Code and other agents",
+  "type": "module",
+  "bin": {
+    "buddy-switch": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "node src/index.ts serve",
+    "dev": "node --watch src/index.ts serve",
+    "test": "node --test test/*.test.ts",
+    "verify:native": "./bin/verify-native.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

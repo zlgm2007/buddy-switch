@@ -1,0 +1,28 @@
+{
+  "available": true,
+  "dbPath": "/Users/zhouliang/.cc-switch/cc-switch.db",
+  "claudeProxyEnabled": true,
+  "contaminatedProviders": [
+    {
+      "id": "207522dc-6676-43d5-8dfa-f972344af8ee",
+      "name": "DeepSeek",
+      "isCurrent": true,
+      "fields": [
+        "ANTHROPIC_AUTH_TOKEN"
+      ]
+    }
+  ],
+  "liveBackupContaminated": true,
+  "liveBackupFields": [
+    "ANTHROPIC_BASE_URL",
+    "ANTHROPIC_AUTH_TOKEN"
+  ],
+  "clean": false,
+  "applied": true,
+  "backupPath": "/Users/zhouliang/.cc-switch/backups/db_backup_before_buddy_repair_20261231091102.db",
+  "repairedProviders": [
+    "207522dc-6676-43d5-8dfa-f972344af8ee"
+  ],
+  "repairedLiveBackup": true,
+  "message": "已备份数据库到 /Users/zhouliang/.cc-switch/backups/db_backup_before_buddy_repair_20261231091102.db，清理 provider 1 个，修复 live backup=true"
+}
