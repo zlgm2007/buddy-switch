@@ -176,3 +176,6 @@ Thumbs.db
 *.pfx
 secrets/
 credentials/
+
+# Local diagnostic evidence (contains local absolute paths, machine logs and snapshots; keep locally, never commit)
+doc/evidence/

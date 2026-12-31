@@ -1,9 +1,0 @@
-{
-  "available": true,
-  "dbPath": "/Users/zhouliang/.cc-switch/cc-switch.db",
-  "claudeProxyEnabled": true,
-  "contaminatedProviders": [],
-  "liveBackupContaminated": false,
-  "liveBackupFields": [],
-  "clean": true
-}
